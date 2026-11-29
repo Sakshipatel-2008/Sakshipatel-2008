@@ -52,14 +52,18 @@ To improve my coding skills and build strong fundamentals step by step. -->
   </tr>
 </table>
 
-<h3 id="️-github-analytics">⚙️ &nbsp;GitHub Analytics</h3>
 
-<p align="center"><br>
-<a href="https://github.com/Sakshipatel-2008">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Sakshipatel-2008&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true&amp;count_private=true">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Sakshipatel-2008&amp;layout=compact&amp;langs_count=8&amp;theme=algolia">
-</a>
+<h3>⚙️ &nbsp;GitHub Analytics</h3>
+
+<p align="center">
+  <a href="https://github.com/Sakshipatel-2008">
+    <img height="180em" src="./profile/stats.svg" />
+    <img height="180em" src="./profile/top-langs.svg" />
+  </a>
 </p>
+
+
+
 <h3 id="-connect-with-me">🤝🏻 &nbsp;Connect with Me</h3>
 <p align="center">
 <!-- <a href="#"><img src="https://img.shields.io/badge/-Portfolio-3423A6?style=flat&amp;logo=Google-Chrome&amp;logoColor=white"></a> -->
